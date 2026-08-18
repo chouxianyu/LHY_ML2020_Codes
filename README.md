@@ -1,5 +1,9 @@
+
+
 # LHY_ML2020_Codes
 该仓库的内容为李宏毅机器学习2020课程的相关代码
+
+本仓库包含 hw1_regression、hw2_classification、hw3_CNN、hw4_RNN、hw5_ExplainableAI、hw6_AdversarialAttack、hw7_NetworkCompression 等作业代码。
 
 ![wechat_qrcode](./wechat_qrcode.jpg)
 
